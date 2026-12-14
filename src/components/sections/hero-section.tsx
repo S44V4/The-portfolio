@@ -2,7 +2,7 @@ import { ChevronDown, Mail } from "lucide-react";
 import TextPressure from "../ui/text-pressure";
 import TextType from "../ui/text-type";
 import { GithubIcon, LinkedinIcon } from "../ui/icons";
-import { motion, useTransform } from "framer-motion";
+import { motion } from "framer-motion";
 
 export default function HeroSection() {
   return (
