@@ -8,6 +8,7 @@ import EditorialScrollSection from "./components/sections/editorial-scroll-secti
 import SkillsSection from "./components/sections/skills-section";
 import ProjectsSection from "./components/sections/projects-section";
 import SlideAboutSection from "./components/sections/slide-about-section";
+import EducationSection from "./components/sections/education-section";
 import ContactSection from "./components/sections/contact-section";
 import SmoothScroll from "./components/ui/smooth-scroll";
 
@@ -121,6 +122,7 @@ function App() {
 
           <SkillsSection />
           <ProjectsSection />
+          <EducationSection />
           <ContactSection />
         </main>
 
