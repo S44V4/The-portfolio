@@ -1,0 +1,190 @@
+================================================================================
+          PROJECT & PORTFOLIO TEXTUAL CONTENT SPECIFICATION SHEET
+                     Candidate & Project: Salwan Subair (SAAVA)
+================================================================================
+
+--------------------------------------------------------------------------------
+1. PERSONAL & BRANDING DETAILS
+--------------------------------------------------------------------------------
+- Full Name: Salwan Subair
+- Brand / Logo Name: SAAVA
+- Navbar Brand: salwan.
+- Professional Title: Data Analyst / AI & Data Science Engineer
+- Tagline / Slogan: BE MORE, BE ELEGANT, BE YOURSELF
+- Loading Screen Text: SAAVA — Curating Experience
+- Location: Kollam, Kerala, India
+- Email: salwansubair7@gmail.com
+- Phone / Contact: +91 8157005592
+- GitHub URL: https://github.com/S44V4 (Handle: @S44V4)
+- LinkedIn URL: https://linkedin.com/in/salwan-subair (Handle: @salwan-subair)
+
+--------------------------------------------------------------------------------
+2. PROFESSIONAL SUMMARY / ABOUT ME
+--------------------------------------------------------------------------------
+AI and Data Science undergraduate (graduating 2027) with research experience in 
+deep learning, multimodal AI, and large-scale data pipelines. Built and shipped 
+production-grade ML systems end-to-end — from data ingestion through model 
+training, evaluation, and deployment. Strong foundation in algorithms, 
+distributed systems, and software engineering best practices. Seeking software 
+engineering and ML research roles to build scalable, high-impact systems.
+
+--------------------------------------------------------------------------------
+3. WEBSITE NAVIGATION & HERO SECTION
+--------------------------------------------------------------------------------
+[Navigation Links]
+- About (#about)
+- Skills (#skills)
+- Projects (#projects)
+- Education (#education)
+- Contact (#contact)
+- Call to Action: "Hire me"
+
+[Hero Section Content]
+- Main Display Name: SAAVA
+- Subtitle Badge: DATA ANALYST
+- Animated Typewriter Text: BE MORE, BE ELEGANT, BE YOURSELF
+- Social Icons: LinkedIn, GitHub, Mail
+- Scroll Indicator: "Scroll"
+
+--------------------------------------------------------------------------------
+4. EDITORIAL SCROLL / PHILOSOPHY SECTION
+--------------------------------------------------------------------------------
+- RESEARCH: Building multimodal deep learning frameworks for seizure onset zone 
+  localization. CNN-Transformer hybrids, iEEG + fMRI fusion.
+- BUILD: Founder of Dop — an AI-driven adverse drug reaction prediction platform. 
+  AUROC 0.866 across 31 ADR targets.
+- SHIP: From academic papers to YC applications to live products. Turning models 
+  into impact.
+
+--------------------------------------------------------------------------------
+5. TECHNICAL SKILLS & ARSENAL
+--------------------------------------------------------------------------------
+- Section Heading: Technical Arsenal
+- Section Title: The full stack.
+- Section Description: From low-level algorithms to distributed systems and 
+  production ML.
+
+[Categorized Skills]
+- Languages: Python, C, C++, JavaScript, SQL, HTML/CSS
+- ML / AI Frameworks & Models: PyTorch, TensorFlow, Scikit-learn, XGBoost, 
+  Graph Attention Networks (GAT), Transformers, CNNs, DenseNet, PCA, NLP/NER
+- Data & Big Data: Apache Spark, Hadoop, PostgreSQL, pandas, REST APIs, 
+  data pipeline design
+- Infrastructure & Tools: Git, Linux, Docker (concepts), Kubernetes (concepts), 
+  CI/CD, Azure, MATLAB, CoppeliaSim
+- Testing & Software Engineering: Pytest, modular scripting, code documentation, 
+  version control workflows
+
+--------------------------------------------------------------------------------
+6. FEATURED PROJECTS & PORTFOLIO CARDS
+--------------------------------------------------------------------------------
+- Section Subtitle: Portfolio
+- Section Title: Featured Work
+- Section Subtext: Hover over a project to explore. From multimodal deep 
+  learning research to production data pipelines.
+
+[Key Performance Metrics Cards]
+- Metric 1: 5+ End-to-end systems shipped
+- Metric 2: 0.866 Best AUROC across ADR targets
+- Metric 3: 92% NLP/NER clinical text accuracy
+
+[Project 1: Dop — ADR Prediction]
+- Title: Dop — ADR Prediction
+- Subtitle: AI Startup · Y Combinator Applied
+- Tags: XGBoost, NLP/NER, FDA FAERS, NHANES
+- Key Stat: AUROC 0.866
+- Asset / Video: /DOP.mp4
+- Detailed Summary: Founded and architected Dop, an AI-driven adverse drug reaction 
+  (ADR) prediction platform trained on synthetic multimodal data fusing FDA FAERS 
+  and NHANES datasets. Built an XGBoost ensemble and deep learning network 
+  achieving AUROC 0.866 across 31 ADR targets; NLP/NER module reached 87–92% 
+  accuracy on clinical text extraction. Secured hospital dataset partnership 
+  through Amrita's affiliated hospital; pursuing incubation at Amrita TBI and 
+  applied to Y Combinator.
+
+[Project 2: Seizure Onset Zone Localization]
+- Title: Seizure Onset Zone Localization
+- Subtitle: Deep Learning Research · Publication
+- Tags: PyTorch, CNN-Transformer, GAT, iEEG, fMRI
+- Key Stat: AUC 1.000 (GAT)
+- Detailed Summary: Designed a CNN-Transformer hybrid framework fusing intracranial 
+  EEG and fMRI data to localize epileptic seizure onset zones — a clinically 
+  significant neuroscience problem. Achieved mean LOSO ROC-AUC of 0.578 across 
+  subjects (best subject AUC 0.866); Graph Attention Network (GAT) branch 
+  attained validation AUC of 1.000 on held-out subject data. Implemented 
+  leave-one-subject-out (LOSO) cross-validation pipeline; produced a peer-review-targeted 
+  academic paper with co-author E Abhijith Krishna.
+
+[Project 3: Breast Cancer Classification]
+- Title: Breast Cancer Classification
+- Subtitle: Hybrid Radiomics + Deep Features
+- Tags: DenseNet121, PCA, Transformers
+- Key Stat: BreakHis 400×
+- Detailed Summary: Built a hybrid pipeline combining PCA-reduced radiomic features 
+  with DenseNet121 deep features on the BreakHis 400x histopathology dataset; 
+  fused via a Transformer-based FC network. Demonstrated improved classification 
+  robustness over single-feature baselines across accuracy, precision, recall, 
+  and F1-score; full codebase managed with Git and modular scripting.
+
+[Project 4: Big Data Retail Analytics]
+- Title: Big Data Retail Analytics
+- Subtitle: End-to-end Spark Pipeline
+- Tags: Apache Spark, PostgreSQL, SQL, ALS
+- Key Stat: Large-scale EDA
+- Detailed Summary: Designed and implemented an end-to-end data pipeline using 
+  Apache Spark (ALS) and PostgreSQL to process large-scale retail transaction 
+  datasets; automated EDA surfacing sales trends and demand patterns.
+
+[Project 5: Inverse Kinematics Solver]
+- Title: Inverse Kinematics Solver
+- Subtitle: 3R Planar Robot Arm · Simulation
+- Tags: MATLAB, CoppeliaSim, Pytest, Python
+- Key Stat: Closed-form IK
+- Detailed Summary: Derived closed-form analytical IK equations for a 3-link robot arm; 
+  validated via Python unit tests using Robotics Toolbox and simulated motion 
+  planning in CoppeliaSim.
+
+--------------------------------------------------------------------------------
+7. EDUCATION & QUALIFICATIONS
+--------------------------------------------------------------------------------
+- Institution: Amrita Vishwa Vidyapeetham (2023 – 2027)
+- Degree: B.Tech in Artificial Intelligence and Data Science
+- Location: Kollam, Kerala, India
+- Relevant Coursework: Data Structures & Algorithms, Deep Learning, Distributed 
+  Systems, Computer Networks, Database Systems, Reinforcement Learning, Computer Vision
+
+--------------------------------------------------------------------------------
+8. CERTIFICATIONS
+--------------------------------------------------------------------------------
+- Reinforcement Learning from Human Feedback (RLHF)
+- Transformer Models with PyTorch
+- Machine Learning and Deep Learning
+- Python for Automation and Scripting (Pytest)
+
+--------------------------------------------------------------------------------
+9. SPOKEN LANGUAGES
+--------------------------------------------------------------------------------
+- English (Fluent)
+- Malayalam (Native)
+- Hindi (Proficient)
+- Arabic (Reading & Writing)
+
+--------------------------------------------------------------------------------
+10. CONTACT SECTION & FOOTER
+--------------------------------------------------------------------------------
+- Section Subtitle: Get in touch
+- Section Title: Let's build something remarkable.
+- Section Description: Open to work. Also happy to discuss research collaborations, 
+  open-source projects, or the Dop platform.
+- Contact Direct Mail: salwansubair7@gmail.com
+- Contact Direct Phone: +91 8157005592
+- Contact Links: 
+  - GitHub: github.com/S44V4
+  - LinkedIn: linkedin.com/in/salwan-subair
+- Form Field Labels / Placeholders:
+  - Name Field: "Your name"
+  - Email Field: "your@email.com"
+  - Message Field: "Your message..."
+- Submit Button Text: "Send Message"
+- Footer Copyright: © 2026 Salwan Subair · Built with React, Tailwind & @paper-design/shaders
+================================================================================
